@@ -1,0 +1,30 @@
+appId: com.nexo.desktop
+productName: Nexo
+copyright: Copyright © 2026 Nexo
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - server.ts
+  - server/**/*
+  - src/shared/**/*
+  - src/utils/**/*
+  - electron/**/*
+  - package.json
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+        - ia32
+  icon: src/assets/images/nexo_brand_mark_1796740171114.jpg
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Nexo
+  installerLanguages:
+    - es_ES
+    - en_US

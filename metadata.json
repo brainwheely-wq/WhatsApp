@@ -1,0 +1,6 @@
+{
+  "name": "Nexo",
+  "description": "Plataforma de comunicación de escritorio, mensajería cifrada, llamadas y comunidades para Windows 10 y Windows 11.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
